@@ -68,13 +68,13 @@ export const COMPANIES: Company[] = [
     logo: chickFilALogo,
     logoFit: 'zoom',
     location: 'Atlanta, GA',
-    period: 'Jan 2024 – May 2026',
+    period: 'Jan 2024 – Aug 2025',
     color: '#e51636',
     iconBackground: '#dd0033',
     roles: [
       {
         title: 'Data Engineer Co-op III',
-        period: 'May 2025 – May 2026',
+        period: 'May 2025 – Aug 2025',
         highlights: [
           'Built an ETL pipeline to transfer query history from Databricks to a web portal, enabling self-service access to usage insights and reducing manual support requests by 20+ hours per month.',
           'Improved data pipeline uptime to 99.9% through proactive maintenance, critical fixes, and resolving 10+ on-call alerts via OpsGenie.',
