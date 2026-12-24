@@ -39,17 +39,20 @@ const PlayIcon = () => (
 );
 
 const LandingPage = () => {
-  const current = COMPANIES[0];
+  const current = COMPANIES.at(0);
+  const currentRole = current?.roles.at(0);
 
   return (
     <div className="home">
       <section className="home-hero container">
-        <div className="home-now">
-          <img src={current.logo} alt="" className="home-now-logo" />
-          <span>
-            Currently <strong>{current.roles[0].title}</strong> at {current.shortName}
-          </span>
-        </div>
+        {current && currentRole && (
+          <div className="home-now">
+            <img src={current.logo} alt="" className="home-now-logo" />
+            <span>
+              Currently <strong>{currentRole.title}</strong> at {current.shortName}
+            </span>
+          </div>
+        )}
 
         <h1 className="home-title">Tshisau Musangu</h1>
 
